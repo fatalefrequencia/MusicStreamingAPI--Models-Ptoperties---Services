@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "JqPPpo4f9jK1rHJUL3izcDsS4jafjSR5yogBPr+XL/Q=",
+  "Source": "MusicStreamingAPI",
+  "BasePath": "_content/MusicStreamingAPI",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
